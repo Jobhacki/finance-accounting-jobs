@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>13,028</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>13,153</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-28 16:17 UTC</sub>
+<sub>Snapshot 2026-11-28 20:17 UTC</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**13,028 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-28 16:17 UTC.** Apply links go to the employer's career page or hiring system.
+**13,153 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-28 20:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
@@ -65,6 +65,7 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Tax Examiner V | Commonwealth of Massachusetts | Chelsea, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600082Y&lang=en) |
 | Tax Examiner II | Commonwealth of Massachusetts | Chelsea, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=26000836&lang=en) |
 | BILLING REPRESENTATIVE | JBS Carriers, Inc. | Greeley, CO, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/oss9Bfwo) |
+| Director, Billing to Cash | pointclickcare | Remote, USA | $126.9k-158.6k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/pointclickcare/18f73f69-b849-4a4b-9ecf-a1858b4f5e33) |
 | Accounts Payable Clerk | Jobs for Humanity | Milwaukee, WI, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164096669) |
 | Copy of Accounts Payable Clerk | Jobs for Humanity | Cheyenne, WY, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164097269) |
 | Copy of Copy of Accounts Payable Clerk | Jobs for Humanity | Charleston, WV, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164097389) |
@@ -82,7 +83,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Senior Associate/Analyst- GL Accounting | ashland | IN-HYDERABAD-DIVYASHREE |  | 2026-11-27 | [Apply](https://ashland.wd12.myworkdayjobs.com/en-US/ashlandcareers1/job/IN-HYDERABAD-DIVYASHREE/Senior-Associate-Analyst--GL-Accounting_2026-0686) |
 | Sr. Associate, Equipment Finance and Contract Management | alcon | Fort Worth, Texas |  | 2026-11-27 | [Apply](https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Fort-Worth-Texas/Sr-Associate--Equipment-Finance-and-Contract-Management_R-2026-51073-1) |
 | Especialista de Consumer Finance (Tijuana B.C) | bbva | Baja California, Tijuana, 22014 |  | 2026-11-27 | [Apply](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/Baja-California-Tijuana-22014/Especialista-de-Consumer-Finance--Tijuana-BC-_JR00121257) |
-| Infusion Billing Specialist | Infusion for Health | US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbd15f9c-3d9c-4a34-89ad-d6903afab511&ccId=19000101_000001&jobId=616906&lang=en_US&source=CC2) |
 | Financial Analyst | Newmark Group | San Francisco, CA, United States |  | 2026-11-26 | [Apply](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250615) |
 | Director of Treasury | Barracuda Networks Inc. | Campbell, CA, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ohV7AfwD) |
 | Tax Specialist | bakerhughes | CO-BOGOTA-CARRERA 7 NO 123-35 |  | 2026-11-26 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/CO-BOGOTA-CARRERA-7-NO-123-35/Tax-Specialist_R172049) |
@@ -99,6 +99,9 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Sr. Oracle Fusion Financial Analyst | avav | 2 Locations |  | 2026-11-26 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Remote---Kentucky/Enterprise-Analyst--Sr---Oracle-Fusion-Finance---EPM_8401) |
 | Payroll/HR Manager | pacs |  |  | 2026-11-26 | [Apply](https://pacs.wd108.myworkdayjobs.com/en-US/pacs/job/The-Park-In-Plano/Payroll-HR-Manager_JR191305) |
 | Senior Financial Analyst, Operations and Manufacturing | NVIDIA | US, CA, Santa Clara |  | 2026-11-26 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Financial-Analyst--Operations-and-Manufacturing_JR2030264) |
+| Billing Specialist | Springhill Medical Center | Springhill, LA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694674) |
+| Staff Accountant (Hybrid) | Weekes Forest Products Inc | OAKDALE, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693060) |
+| Accounts Payable Specialist | Harmar Mobility LLC | SARASOTA, FL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693105) |
 | Financial Analyst-Specialist | Sunward | Albuquerque, NM |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694298) |
 | Staff Accountant | ELMET TECHNOLOGIES LLC | LEWISTON, ME |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693363) |
 | Staff Accountant / Bookkeeper | Virginia Living Museum, Inc. | Newport News, VA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4658370) |
@@ -117,11 +120,12 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Senior Manager, Payroll | Fortinet | Sunnyvale, CA, United States |  | 2026-11-25 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25066) |
 | Financial Analyst II | Hologic | San Diego, CA, United States |  | 2026-11-25 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12867) |
 | Senior Director, Finance and Accounting Advisory Services | armaninollp | 16 Locations |  | 2026-11-25 | [Apply](https://armaninollp.wd1.myworkdayjobs.com/en-US/armanino/job/Austin-Texas/Senior-Director--Finance-and-Accounting-Advisory-Services_JR104599) |
+| Senior Manager, FP&A | protolabs | Maple Plain, MN | $117k-175.6k/yr | 2026-11-25 | [Apply](https://jobs.lever.co/protolabs/20fc763e-b38b-4251-bb23-ee322ef6aca9) |
+| Accounting Manager, Debt &Corporate | pivotenergy | Denver, Colorado | $95k-130k/yr | 2026-11-25 | [Apply](https://jobs.lever.co/pivotenergy/c34cea7c-019d-437f-89d3-4dd698860ab3) |
 | Controller | Omnia Exterior Solutions |  |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694128) |
 | Controller | Omnia Exterior Solutions | Westerville, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694143) |
 | Accounts Payable | Larson Financial Holdings, LLC | Chesterfield, MO |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694760) |
-| Senior Accountant | onceuponafarm | Remote |  | 2026-11-25 | [Apply](https://jobs.lever.co/onceuponafarm/d2ade8a1-d148-4888-8b17-a0145de54402) |
-| Billing Specialist | momsmeals | Ankeny, IA |  | 2026-11-25 | [Apply](https://jobs.lever.co/momsmeals/5130ffa3-4517-4994-900a-7b13e477a270) |
+| Director, Finance Data, Reporting & AI | veeamsoftware | Remote, United States |  | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5045175101) |
 | Senior Accountant | ascendhealthcare | Remote |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/ascendhealthcare/jobs/5309711007) |
 | Internal Audit Senior Specialist | Wise | Austin, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/Wise/744000163767669) |
 | Senior Manager, Global Inventory and Cost Accounting | revolutionmedicines | Redwood City, California, United States |  | 2026-11-25 | [Apply](https://www.revmed.com/careers-list/?gh_jid=8217278003) |
@@ -201,10 +205,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Payroll Specialist (France) | oyster | EMEA |  | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/oyster/6aac1272-c8a4-49d2-b390-b31e5e6985b2) |
 | Finance Director | lonza | IN - Haryana |  | 2026-11-25 | [Apply](https://lonza.wd3.myworkdayjobs.com/en-US/lonza_careers/job/IN---Haryana/Finance-Director_R80345) |
 | Accounting Manager | ci | US-FL-Miami-830 Brickell-4800 |  | 2026-11-25 | [Apply](https://ci.wd3.myworkdayjobs.com/en-US/corient_external_career-site/job/US-FL-Miami-830-Brickell-4800/Accounting-Manager_JR6706) |
-| Tax Director, Privately Held Business | armaninollp | 2 Locations |  | 2026-11-25 | [Apply](https://armaninollp.wd1.myworkdayjobs.com/en-US/armanino/job/New-York-City-New-York-Madison-Ave/Tax-Director--Privately-Held-Business_JR104592) |
-| Accounting and Finance Intern | bannerhealth | Remote Arizona |  | 2026-11-25 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Remote-Arizona/Accounting-and-Finance-Intern_R4458595) |
-| Universal Studios Hollywood, Finance & Strategy Internship – Summer 2027 | NBCUniversal | Universal City, CALIFORNIA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163603019) |
-| Associate Director of Finance | Harvard University | Boston, MA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/HarvardUniversity/3743990017079946) |
 <!-- JOBS_TABLE_END -->
 
 <details>
