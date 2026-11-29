@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>12,970</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>13,133</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 04:19 UTC</sub>
+<sub>Snapshot 2026-11-29 08:17 UTC</sub>
 
 </div>
 
@@ -50,11 +50,12 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**12,970 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**13,133 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 08:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Financial Services Tax Senior Manager | crowe | 16 Locations |  | 2026-11-29 | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/New-York-NY-USA/Financial-Services-Tax-Senior-Manager_R-52759) |
 | Senior Business Assistant (to the CFO) | Humanoid | US (Remote) |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/humanoid/be484959-b17e-48e7-a698-d4285af2732c) |
 | Accounts Payable Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119196) |
 | Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119366) |
@@ -87,7 +88,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Director of Treasury | Barracuda Networks Inc. | Campbell, CA, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ohV7AfwD) |
 | Tax Specialist | bakerhughes | CO-BOGOTA-CARRERA 7 NO 123-35 |  | 2026-11-26 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/CO-BOGOTA-CARRERA-7-NO-123-35/Tax-Specialist_R172049) |
 | Client Finance Manager | monks | New York, United States |  | 2026-11-26 | [Apply](https://www.monks.com/careers/6268450004/job?gh_jid=6268450004) |
-| Dental Billing Specialist | Dental Dreams | Corporate, Chicago, IL, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=057a139b-6aeb-401d-a4b5-72c6ce0c8831&ccId=19000101_000001&jobId=585878&lang=en_US&source=CC2) |
 | Accountant | maxon | Thousand Oaks, CA, United States |  | 2026-11-26 | [Apply](https://maxon.wd103.myworkdayjobs.com/en-US/maxo/job/Thousand-Oaks-CA-United-States/Accountant_JR100543) |
 | Tax Senior Manager | bakertilly | USA AZ Tempe |  | 2026-11-26 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-AZ-Tempe/Tax-Senior-Manager_JR109148-1) |
 | Tax Manager - Small Business | bakertilly | USA MN Minneapolis |  | 2026-11-26 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-MN-Minneapolis/Tax-Manager---Small-Business_JR109132) |
