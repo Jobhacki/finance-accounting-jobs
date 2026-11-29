@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>12,991</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>12,970</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 00:18 UTC</sub>
+<sub>Snapshot 2026-11-29 04:19 UTC</sub>
 
 </div>
 
@@ -50,11 +50,12 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**12,991 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 00:18 UTC.** Apply links go to the employer's career page or hiring system.
+**12,970 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 04:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Senior Business Assistant (to the CFO) | Humanoid | US (Remote) |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/humanoid/be484959-b17e-48e7-a698-d4285af2732c) |
 | Accounts Payable Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119196) |
 | Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119366) |
 | Accountant | City of New York | Long Island City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119561) |
@@ -86,6 +87,7 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Director of Treasury | Barracuda Networks Inc. | Campbell, CA, United States |  | 2026-11-26 | [Apply](https://jobs.jobvite.com/barracuda-networks-inc/job/ohV7AfwD) |
 | Tax Specialist | bakerhughes | CO-BOGOTA-CARRERA 7 NO 123-35 |  | 2026-11-26 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/CO-BOGOTA-CARRERA-7-NO-123-35/Tax-Specialist_R172049) |
 | Client Finance Manager | monks | New York, United States |  | 2026-11-26 | [Apply](https://www.monks.com/careers/6268450004/job?gh_jid=6268450004) |
+| Dental Billing Specialist | Dental Dreams | Corporate, Chicago, IL, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=057a139b-6aeb-401d-a4b5-72c6ce0c8831&ccId=19000101_000001&jobId=585878&lang=en_US&source=CC2) |
 | Accountant | maxon | Thousand Oaks, CA, United States |  | 2026-11-26 | [Apply](https://maxon.wd103.myworkdayjobs.com/en-US/maxo/job/Thousand-Oaks-CA-United-States/Accountant_JR100543) |
 | Tax Senior Manager | bakertilly | USA AZ Tempe |  | 2026-11-26 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-AZ-Tempe/Tax-Senior-Manager_JR109148-1) |
 | Tax Manager - Small Business | bakertilly | USA MN Minneapolis |  | 2026-11-26 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-MN-Minneapolis/Tax-Manager---Small-Business_JR109132) |
@@ -112,7 +114,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Staff Accountant | Advanced Cooling Technologies, Inc | Lancaster, PA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694612) |
 | Accounts Payable Dealership Automotive | Sam Packs Five Star Ford LTD | Farmers Branch, TX |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693288) |
 | Billing Associate (On Site) | Acuity Eye Group | Arcadia, CA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695160) |
-| Financial Analyst | 3Degrees | San Francisco, California, US |  | 2026-11-25 | [Apply](https://apply.workable.com/j/338942586B) |
 | Financial Analyst - Midvale (In Office) | Zions Bank | Midvale, UT, US |  | 2026-11-25 | [Apply](https://zionsbancorp.taleo.net/careersection/joinexternalmobile/jobdetail.ftl?job=072255&lang=en) |
 | Senior Analyst, Transformation Finance | Chubb | Philadelphia, PA, United States |  | 2026-11-25 | [Apply](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38735) |
 | Senior Accountant – Regulatory Accounting | Southern Company | Atlanta, GA, United States |  | 2026-11-25 | [Apply](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/20667) |
@@ -120,7 +121,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Finance Supervisor, Ford Energy | Ford Motor Company | Glendale, KY, United States |  | 2026-11-25 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74456) |
 | Senior Manager, Payroll | Fortinet | Sunnyvale, CA, United States |  | 2026-11-25 | [Apply](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25066) |
 | Financial Analyst II | Hologic | San Diego, CA, United States |  | 2026-11-25 | [Apply](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12867) |
-| Controller | Alaskan Brewing Company | Juneau, AK, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2c5c8bd-15ed-4fba-8163-facc0ee88626&ccId=19000101_000001&jobId=577360&lang=en_US&source=CC2) |
 | Senior Director, Finance and Accounting Advisory Services | armaninollp | 16 Locations |  | 2026-11-25 | [Apply](https://armaninollp.wd1.myworkdayjobs.com/en-US/armanino/job/Austin-Texas/Senior-Director--Finance-and-Accounting-Advisory-Services_JR104599) |
 | Controller | Omnia Exterior Solutions |  |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694128) |
 | Controller | Omnia Exterior Solutions | Westerville, OH |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694143) |
