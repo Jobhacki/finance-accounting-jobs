@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>12,983</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>13,244</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 00:19 UTC</sub>
+<sub>Snapshot 2026-11-30 04:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,13 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**12,983 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**13,244 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Senior Vice President, Finance Transformation | Mastercard | Purchase, New York |  | 2026-11-30 | [Apply](https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Purchase-New-York/Senior-Vice-President--Finance-Transformation_R-295808-1) |
+| Pricing Analyst | InternationalSOSGovernmentMedicalServices | Houston, TX, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000164192779) |
 | Financial Services Tax Senior Manager | crowe | 16 Locations |  | 2026-11-29 | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/New-York-NY-USA/Financial-Services-Tax-Senior-Manager_R-52759) |
 | Senior Business Assistant (to the CFO) | Humanoid | US (Remote) |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/humanoid/be484959-b17e-48e7-a698-d4285af2732c) |
 | Accounts Payable Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119196) |
@@ -203,8 +205,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Senior Accountant | snapdocs | United States |  | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/snapdocs/ace1e893-0ece-458e-985a-249fc033f750) |
 | Head of Finance | wrike | US - Remote |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/wrike/jobs/4758211005) |
 | Controller | reachdesk | Charlotte, North Carolina, United States |  | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/reachdesk/jobs/5048172101) |
-| Payroll Specialist (France) | oyster | EMEA |  | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/oyster/6aac1272-c8a4-49d2-b390-b31e5e6985b2) |
-| Finance Director | lonza | IN - Haryana |  | 2026-11-25 | [Apply](https://lonza.wd3.myworkdayjobs.com/en-US/lonza_careers/job/IN---Haryana/Finance-Director_R80345) |
 <!-- JOBS_TABLE_END -->
 
 <details>
