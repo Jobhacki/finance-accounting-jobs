@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>13,186</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>13,319</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-01</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-01 08:18 UTC</sub>
+<sub>Snapshot 2026-12-01 12:17 UTC</sub>
 
 </div>
 
@@ -50,11 +50,15 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**13,186 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 08:18 UTC.** Apply links go to the employer's career page or hiring system.
+**13,319 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-01 12:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Tax Manager - C- Corp | bpmcpa | United States | $128k-168k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/bpmcpa/11f8233d-b829-4668-95a4-96fbea079493) |
+| Bookkeeper II | City of New York | New York, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017148501) |
+| Analyst - Technology Budget & Management | City of New York | New York, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149066) |
+| Asset Class Head of Private Equity | City of New York | New York City, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017149126) |
 | Senior International Tax Analyst | borgwarner | Auburn Hills - Michigan - USA |  | 2026-12-01 | [Apply](https://borgwarner.wd5.myworkdayjobs.com/en-US/borgwarner_careers/job/Auburn-Hills---Michigan---USA/Senior-International-Tax-Analyst_R2026-4720) |
 | Tax Manager- Individual Tax Services | bakertilly | 2 Locations |  | 2026-12-01 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-NY-New-York-City-66-Hudson-Blvd-E/Tax-Manager--Individual-Tax-Services_JR109194) |
 | Tax Senior Manager | bakertilly | USA MN Minneapolis |  | 2026-12-01 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-MN-Minneapolis/Tax-Senior-Manager_JR109167) |
@@ -84,10 +88,22 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Sr Technology Financial Analyst | U.S. Bank | Hopkins, MN |  | 2026-12-01 | [Apply](https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers/job/Hopkins-MN/Sr-Technology-Financial-Analyst_2026-0036546) |
 | Director, FP&A- Capital One Shopping | Capital One | McLean, VA |  | 2026-12-01 | [Apply](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Director--FP-A--Capital-One-Shopping_R247815-1) |
 | Billing Associate- Collections | Avera Health | Sioux Falls, SD |  | 2026-12-01 | [Apply](https://avera.wd5.myworkdayjobs.com/en-US/avera-careers/job/Sioux-Falls-SD/Billing-Associate--Collections_R-260032307) |
+| Billing Specialist II | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-11-30 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=989696&lang=en) |
+| Prin Financial Analyst – Programs | Textron | Wilmington, MA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346495&lang=en) |
+| Sr Financial Analyst – Programs | Textron | Wilmington, MA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346493&lang=en) |
+| Manager, Finance | Textron | Wilmington, MA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346501&lang=en) |
+| Tax Fraud Investigator IV | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-11-30 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600081K&lang=en) |
+| Deputy Director, Finance | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-11-30 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600086H&lang=en) |
+| Payroll Administrator | Stantec | Phoenix, AZ, United States |  | 2026-11-30 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009105) |
+| Accounting Policy Compliance Senior Analyst | Cummins | Indianapolis, IN, United States |  | 2026-11-30 | [Apply](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2440184) |
+| Financial Analyst | Savannah River National Laboratory | Aiken, SC, United States |  | 2026-11-30 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2253) |
+| Finance Associate, Accounts Receivable | Sherwin-Williams | Dallas, TX, United States |  | 2026-11-30 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630128) |
+| Sr. Manager, Global Tax Technology & Data | Sherwin-Williams | Cleveland, OH, United States |  | 2026-11-30 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630124) |
+| Sr. Manager Commercial Finance | Vertiv | Westerville, OH, United States |  | 2026-11-30 | [Apply](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20289252) |
+| Financial Accountant | Orlando Telephone Company Inc | Orlando, FL |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697524) |
+| Senior Accounting Clerk | StepStone Hospitality Inc. | Salt Lake City, UT |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698841) |
+| Financial Controller - Industrial Services Industry | teamshares | Remote |  | 2026-11-30 | [Apply](https://jobs.lever.co/teamshares/e15c06b2-78ac-4ae1-98d7-09a4bb509652) |
 | Accounting Analyst, Accounts Payable | National Committee for Quality Assurance | Washington, DC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4552246) |
-| Tax CPA - High-Net-Worth, Trust & Estate Planning (Bergen County, NJ) | AlphaX | Paramus, New Jersey, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/D3BEFD9A4A) |
-| Senior Tax CPA - Advise Business Owners & Professional Practices (NJ) | AlphaX | Westfield, New Jersey, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/129F4CDFEF) |
-| Senior Accountant - Lead a Key Client Account, Sage (Cranford, NJ) | AlphaX | Cranford, New Jersey, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/8844E5EA84) |
 | Payroll Specialist | aero | El Segundo, CA |  | 2026-11-30 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/Payroll-Specialist_R017324) |
 | Accounting Manager | swoogo | Remote - United States |  | 2026-11-30 | [Apply](https://swoogo.events/careers/job-listing/4759429005/?gh_jid=4759429005) |
 | Director, Manufacturing Finance & Cost Accounting | saildroneinc | Alameda, California, United States |  | 2026-11-30 | [Apply](https://www.saildrone.com/careers/available-jobs?gh_jid=4527181009) |
@@ -114,6 +130,7 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Project Accounting Analyst | apexcompanies | Houston, TX |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5493950008) |
 | Senior Accountant / Tax, Audit & Accounting | current-advisors | Fair Lawn, NJ | $100k-150k/yr | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/current-advisors/b3cbb7f2-7a01-45f8-bafd-b22878fb5aba) |
 | Director, Finance | AbbVie | Mettawa, IL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017142717) |
+| Pro Finance Intern | advanceauto | Raleigh, NC |  | 2026-11-30 | [Apply](https://advanceauto.wd5.myworkdayjobs.com/en-US/advanceexternalcareers/job/Raleigh-NC/Pro-Finance-Intern_R-0621121) |
 | Accounting Specialist | cityofgalveston | Galveston, TX |  | 2026-11-30 | [Apply](https://cityofgalveston.wd12.myworkdayjobs.com/en-US/cityofgalvestontexascareers/job/Galveston-TX/Accounting-Specialist_JR100514) |
 | Accounting Technician Senior | bernco | Albuquerque, NM |  | 2026-11-30 | [Apply](https://bernco.wd1.myworkdayjobs.com/en-US/berncocareers/job/Albuquerque-NM/Accounting-Technician-Senior_JR103959-1) |
 | HPC CS Financial & Reporting Controller | cgg | Houston, United States of America |  | 2026-11-30 | [Apply](https://cgg.wd103.myworkdayjobs.com/en-US/viridiencareers/job/Houston-United-States-of-America/HPC-CS-Financial---Reporting-Controller_JR101595) |
@@ -135,10 +152,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Director, Project Finance | siliconranch | Nashville, TN |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/siliconranch/jobs/5494020008) |
 | Managed Accounting Staff | schneiderdowns | Pittsburgh, Pennsylvania, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/schneiderdowns/jobs/4526131009) |
 | Senior Manager, Financial Planning & Analysis | revloncorporate | New York, New York |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/revloncorporate/jobs/5492031008) |
-| Senior Accountant - Provo | qualtrics | Provo, Utah, United States |  | 2026-11-30 | [Apply](https://www.qualtrics.com/careers/us/en/job/8415224?gh_jid=8415224) |
-| Senior Accountant | qualtrics | Provo, Utah, United States |  | 2026-11-30 | [Apply](https://www.qualtrics.com/careers/us/en/job/8415119?gh_jid=8415119) |
-| Billing Specialist | qualtrics | Provo, Utah, United States |  | 2026-11-30 | [Apply](https://www.qualtrics.com/careers/us/en/job/8415205?gh_jid=8415205) |
-| Senior Accountant | qualio | United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/qualio/jobs/8219348003) |
 | Billing Specialist | Ophelia | United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/ophelia/jobs/5493770008) |
 | Sales Commission Accountant | WestgateResorts | Orlando, FL, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/WestgateResorts/744000164379079) |
 | Finance Internal Audit Associate | The Nielsen Company | Remote, NY, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017129976) |
@@ -166,6 +179,8 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Financial Analyst | schreiberfoods | Richland Center, WI |  | 2026-11-30 | [Apply](https://schreiberfoods.wd115.myworkdayjobs.com/en-US/schreiber_careers/job/Richland-Center-WI/Financial-Analyst_R0038712) |
 | Accounting Technician I (Pender CI) | nc | Pender County, NC |  | 2026-11-30 | [Apply](https://nc.wd108.myworkdayjobs.com/en-US/nc_careers/job/Pender-County-NC/Accounting-Technician-I--Pender-CI-_JR-129001) |
 | Accounts Payable Specialist | bhs | Louisville, KY |  | 2026-11-30 | [Apply](https://bhs.wd1.myworkdayjobs.com/en-US/careers/job/Louisville-KY/Accounts-Payable-Specialist_R26109392) |
+| Tax Analyst | Target | 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 |  | 2026-11-30 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Tax-Analyst_R0000481732) |
+| Sr. Manager, Fixed Assets Accounting | Target | 7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445 |  | 2026-11-30 | [Apply](https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Manager--Fixed-Assets-Accounting_R0000481663) |
 | Corporate FP&A Manager | Waymo | Mountain View, CA, USA |  | 2026-11-30 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8373704) |
 | Associate Manager - Accounts Payable (Freight Audit) | Uber Freight | Rogers, AR 72758, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5464054008) |
 | Senior Accounting Associate | spauldingridge | Chicago, Denver, Houston, Minneapolis, New York |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/spauldingridge/jobs/6273496004) |
@@ -184,27 +199,12 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Pricing Analyst | InternationalSOSGovernmentMedicalServices | Houston, TX, US |  | 2026-11-30 | [Apply](https://jobs.smartrecruiters.com/InternationalSOSGovernmentMedicalServices/744000164192779) |
 | Financial Services Tax Senior Manager | crowe | 16 Locations |  | 2026-11-29 | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/New-York-NY-USA/Financial-Services-Tax-Senior-Manager_R-52759) |
 | Senior Business Assistant (to the CFO) | Humanoid | US (Remote) |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/humanoid/be484959-b17e-48e7-a698-d4285af2732c) |
-| Accounts Payable Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119196) |
-| Auditor | City of New York | New York City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119366) |
-| Accountant | City of New York | Long Island City, NY, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017119561) |
 | Financial Services Tax Senior Associate | crowe | 14 Locations |  | 2026-11-28 | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/New-York-NY-USA/Financial-Services-Tax-Senior-Associate_R-52757) |
 | Financial Services Tax Manager | crowe | 14 Locations |  | 2026-11-28 | [Apply](https://crowe.wd12.myworkdayjobs.com/en-US/external_careers/job/New-York-NY-USA/Financial-Services-Tax-Manager_R-52756) |
 | Senior Director, Commercial Finance | monks | New York, United States |  | 2026-11-28 | [Apply](https://www.monks.com/careers/6262124004/job?gh_jid=6262124004) |
+| Staff Accountant I | Seabrook Island Club | Johns Island, SC |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695347) |
 | Tax Examiner V | Commonwealth of Massachusetts | Springfield, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600082E&lang=en) |
-| Tax Examiner V | Commonwealth of Massachusetts | Chelsea, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=2600082Y&lang=en) |
-| Tax Examiner II | Commonwealth of Massachusetts | Chelsea, MA, US |  | 2026-11-27 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=26000836&lang=en) |
 | BILLING REPRESENTATIVE | JBS Carriers, Inc. | Greeley, CO, United States |  | 2026-11-27 | [Apply](https://jobs.jobvite.com/jbs/job/oss9Bfwo) |
-| Director, Billing to Cash | pointclickcare | Remote, USA | $126.9k-158.6k/yr | 2026-11-27 | [Apply](https://jobs.lever.co/pointclickcare/18f73f69-b849-4a4b-9ecf-a1858b4f5e33) |
-| Accounts Payable Clerk | Jobs for Humanity | Milwaukee, WI, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164096669) |
-| Copy of Accounts Payable Clerk | Jobs for Humanity | Cheyenne, WY, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164097269) |
-| Copy of Copy of Accounts Payable Clerk | Jobs for Humanity | Charleston, WV, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164097389) |
-| Tax Jr. Analyst | bacardi | Escazu, San Jose |  | 2026-11-27 | [Apply](https://bacardi.wd3.myworkdayjobs.com/en-US/jobs_bacardi/job/Escazu-San-Jose/Tax-Jr-Analyst_R26_02213-1) |
-| Scheduling & Billing Specialist - OP Physical Therapy - Physical Therapy Oxford... | easyservice | Cincinnati, OH |  | 2026-11-27 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Cincinnati-OH/Scheduling---Billing-Specialist---OP-Physical-Therapy---Physical-Therapy-Oxford-and-WOSM-Outreach_R290959) |
-| Billing Analyst, Junior | bah | 2 Locations |  | 2026-11-27 | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/McLean-VA/Billing-Analyst--Junior_R0254334) |
-| Business Pricing Analyst | rxsense | Remote-US |  | 2026-11-27 | [Apply](https://job-boards.greenhouse.io/rxsense/jobs/4758940005) |
-| Strategic Finance Manager | Jerry | Remote | $150k-225k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/5eda8c29-89e0-4a72-9520-be1054ca3fc0) |
-| Manager, Strategic Finance | Jerry | Remote | $150k-225k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/be0f1a0f-d75e-43ac-864f-c37e0ec7c647) |
-| Finance Manager | Jerry | Remote | $150k-225k/yr | 2026-11-27 | [Apply](https://jobs.ashbyhq.com/Jerry.ai/dc5ccc7d-e993-4204-8516-689428db9ecf) |
 <!-- JOBS_TABLE_END -->
 
 <details>
