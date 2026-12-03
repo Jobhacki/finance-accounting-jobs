@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>10,666</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>10,834</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 08:19 UTC</sub>
+<sub>Snapshot 2026-12-03 12:19 UTC</sub>
 
 </div>
 
@@ -50,15 +50,32 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**10,666 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 08:19 UTC.** Apply links go to the employer's career page or hiring system.
+**10,834 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 12:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Payroll Practitioner | TOTE Maritime Alaska | Jacksonville, FL, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=90e1ab88-5383-4d81-a4a9-244037c6f896&ccId=19000101_000001&jobId=579057&lang=en_US&source=CC2) |
+| Dearborn Stamping Controller | Ford Motor Company | Dearborn, MI, United States |  | 2026-12-03 | [Apply](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74581) |
+| Auditor, Bureau of Audit Services | City of New York | Long Island City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210856) |
+| Sr. Accounting Associate | City of New York | New York City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211526) |
 | Director of Financial Planning & Analysis (FP&A) | Dungarvin | Mendota Heights, MN, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164919349) |
+| Financial Analyst I, Emergency Medicine | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=987522&lang=en) |
+| Accountant III, Budget and Resource Office | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991718&lang=en) |
+| Financial Analyst I | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-12-02 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008C5&lang=en) |
+| Accounting Manager - COR | D.R. Horton | Arlington, TX, US |  | 2026-12-02 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2606040&lang=en) |
+| Financial Analyst | Ralliant | Chandler, AZ, United States |  | 2026-12-02 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11418) |
+| Manager, Project Accounting | WSP | United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100523) |
+| Financial Analyst | ESPERANZA HEALTH CENTERS | Chicago, IL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4172721) |
+| Finance Specialist | Lincoln Hills Development Corporation | Tell City, IN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706484) |
+| Financial Reporting & Technical Accounting Manager | ADP employer a8640902 | El Segundo, CA, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8640902-eec9-493d-8134-ea53c6bb2acd&ccId=19000101_000001&jobId=959607&lang=en_US&source=CC2) |
+| Senior FP&A Analyst | ADP employer a8640902 | El Segundo, CA, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8640902-eec9-493d-8134-ea53c6bb2acd&ccId=19000101_000001&jobId=959606&lang=en_US&source=CC2) |
+| TREASURY AND REVENUE MANAGER | ADP employer a4a17fb0 | South Fulton, GA, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a4a17fb0-464c-4512-9e8d-1d4c6880cfdc&ccId=19000101_000001&jobId=576998&lang=en_US&source=CC2) |
+| Income Auditor - Temporary | alterra | Denver, CO |  | 2026-12-02 | [Apply](https://alterra.wd1.myworkdayjobs.com/en-US/alterramountaincompany/job/Denver-CO/Income-Auditor---Temporary_JR137127-1) |
+| Income Auditor | alterra | Denver, CO |  | 2026-12-02 | [Apply](https://alterra.wd1.myworkdayjobs.com/en-US/alterramountaincompany/job/Denver-CO/Income-Auditor_JR137126-1) |
+| Tax Manager - PCS | bpmcpa | Santa Rosa, CA | $128k-168k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/bpmcpa/1aa5830e-0e2b-4bae-8b2d-e3f51d8db5e8) |
+| Sr. Accountant | Included Health | Remote |  | 2026-12-02 | [Apply](https://jobs.lever.co/includedhealth/8f609ddf-cdf1-4674-9447-23fedbbd83e5) |
+| Senior Analyst, Finance, e.l.f. Brands | elfbeauty | Oakland, CA | $80k-110k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/elfbeauty/a4549b7f-0f4e-4a34-a37d-12c516868b0d) |
 | Financial Controller | CSL CPAs | Sarasota, FL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703526) |
-| Tax Partner / M&A | Aprio | Atlanta, GA |  | 2026-12-02 | [Apply](https://jobs.lever.co/Aprio/fa2cbbf4-44d1-48cc-930d-3c2811ec6328) |
 | Tax Associate | ascendtogether | Cheyenne, WY; Fort Collins, CO; Remote - US |  | 2026-12-02 | [Apply](https://www.ascendtogether.com/partner-firms-jobs/?gh_jid=5285133007) |
 | PMC: Payroll Specialist | pmc | California - Los Angeles Office |  | 2026-12-02 | [Apply](https://www.pmc.com/join-our-team/?gh_jid=4760277005#/jobs/4760277005) |
 | Senior Manager, Accounting | palmettocleantech | 1616 Camden Rd Charlotte, NC 28203 |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5498268008) |
@@ -108,6 +125,7 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Billing Representative (Remote) | Munson Healthcare | Remote, Michigan, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017197666) |
 | Warranty Auditor | MSXInternational | Detroit, MI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MSXInternational/3743990017195256) |
 | Warranty Auditor | MSXInternational | Nashville, TN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MSXInternational/3743990017195526) |
+| Accounts Receivable Analyst | fuseglobalpartners | Solon, OH |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fuseglobalpartners/jobs/5498808008) |
 | Tyler Pipe - Accounts Receivable Clerk | McWane | Tyler, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/McWaneInc/3743990017190961) |
 | Senior Director, Financial Planning & Analysis (FP&A) | epicbio | South San Francisco, California, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/epicbio/jobs/6277467004) |
 | Tax Manager | edmentum | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/edmentum/jobs/6270032004) |
@@ -152,12 +170,15 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Senior Accountant | dorsia | Miami, FL or New York, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/dorsia/jobs/5313950007) |
 | Cost Analyst | Carlisle Companies | Waukesha, Wisconsin, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Carlisle/3743990017180386) |
 | VP of Finance | method | New York, NY |  | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/method/7ad8680f-62bd-481e-8f42-df26a5b0e85c) |
-| Controller | ZipLiens | Somerset, Kentucky, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/3CD818DE72) |
+| Accounting Clerk | Levata | Chicago, IL, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/barcodesinc/job/oi19BfwN) |
+| Lead Coordinator, Accounts Payable | Basin Recreation Employment Application | park city, UT |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698919) |
+| Assistant Controller | Blue Mountain Hospital | Blanding, UT, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a0a9f289-91c0-438e-aa1c-506d2887b887&ccId=19000101_000001&jobId=962204&lang=en_US&source=CC2) |
+| Accounting Lead (CPA) | Bask Health | US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/F8FEB31297) |
 | Senior Accountant | Goodwill Industries of New Mexico | Albuquerque, NM |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4701311) |
 | Accounts Payable & Purchasing Associate / Temp to hire | Arrow Finishing, Inc. | Blaine, MN |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4699576) |
-| Senior Manager, Client Accounting & Advisory Services - Technology | Aprio | Atlanta, GA | $144.7k-239.3k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/Aprio/e8db2313-79b1-47ac-bb51-2755a022056c) |
+| Senior Project Accountant | ghj | San Diego, CA |  | 2026-12-01 | [Apply](https://jobs.lever.co/ghj/8a94afe5-3db4-4a18-8cc5-27b48732b939) |
+| Interim Accounting Manager | ghj | San Gabriel, CA |  | 2026-12-01 | [Apply](https://jobs.lever.co/ghj/a0362183-b7bc-47e2-a922-5a629dbec2f9) |
 | Billing Specialist III | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=986170&lang=en) |
-| Senior Financial Analyst, OBGYN | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-01 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991947&lang=en) |
 | Accountant V | Commonwealth of Massachusetts | Canton, MA, US |  | 2026-12-01 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=26000863&lang=en) |
 | Payment Specialist - Finance Department | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-12-01 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008B0&lang=en) |
 | Vice President, Property Tax | Kroll | Atlanta, GA, United States |  | 2026-12-01 | [Apply](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015441) |
@@ -169,7 +190,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Intern, FP&A | Michael Baker International | Moon Township, PA, United States |  | 2026-12-01 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310249) |
 | Cash Applications Accounting Clerk | Michael Baker International | United States |  | 2026-12-01 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310247) |
 | Finance Manager, North America | Arcadis | Highlands Ranch, CO, United States |  | 2026-12-01 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43611) |
-| Senior Tax Accountant | Xsolla | Los Angeles, United States | $110k-125k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/xsolla/bde36160-1be6-4fb8-b5eb-ac0f790178d2) |
 | Loan Accounting Specialist | Idaho First Bank | Boise, ID |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4518430) |
 | Financial Controller | shiphawk | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/shiphawk/jobs/8435765) |
 | Accountant | loftfederal | Arvada, Colorado |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/loftfederal/jobs/5498515008) |
@@ -182,29 +202,9 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Senior Controller (technical accounting) | sprchrgr | Open Role - Fully Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sprchrgr/jobs/4733209006) |
 | Accounts Receivable Specialist (Temporary, 4-5 Months) | nextiva | Scottsdale, Onsite |  | 2026-12-01 | [Apply](https://www.nextiva.com/company/careers-listing?gh_jid=8966418002) |
 | Financial Analyst | loenbro | Dallas, TX |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4526909009) |
-| Tax Manager, Professional Services | Aprio | Walnut Creek, CA | $98k-164k/yr | 2026-12-01 | [Apply](https://jobs.lever.co/Aprio/1b4a4d97-43fd-4a25-bfbf-495099160891) |
 | Accountant I | horacemannservicecorporation | Springfield, IL |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/horacemannservicecorporation/jobs/6262768004) |
 | AR Sr Collections Analyst | fanaticscommerce | Tampa, FL, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/fanaticscommerce/jobs/4513400009) |
 | Senior Associate, Finance & Strategy - New Verticals, Retail | DoorDash USA | San Francisco, CA; Seattle, WA; Los Angeles, CA; Austin, TX; Chicago,... |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8434486) |
-| IT Internal Auditor, AI & Automation | digitalocean98 | Denver |  | 2026-12-01 | [Apply](https://www.digitalocean.com/careers/position/apply/?gh_jid=8433896) |
-| Senior Specialist, NbS Project Development and Finance - R4637 | WorldWildlifeFundInc1 | Washington D.C., US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/WorldWildlifeFundInc1/744000164649777) |
-| Financial Analyst - Provider Reimbursement | Wellmark | Des Moines, IA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/WellmarkInc/744000164665709) |
-| Project Cost Accountant | KPFFConsultingEngineers | Sacramento, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173386) |
-| Senior Project Accountant | KPFFConsultingEngineers | Seattle, WA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173736) |
-| Revenue Accounting Analyst (ASC 606 & Contract Review) | Intuitive | Sunnyvale, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164647009) |
-| Controller | JackLinksProteinSnacks | Underwood, IA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000164643405) |
-| Senior Manager - Fund Accounting (Private Credit) | IQ-EQ | Dallas, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/IQEQ/744000164648379) |
-| Senior Manager - Fund Accounting (Private Credit) | IQ-EQ | Frisco, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/IQEQ/744000164648469) |
-| Senior Manager - Fund Accounting (Private Credit) | IQ-EQ | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/IQEQ/744000164648509) |
-| Technical Revenue Accounting Manager | Snowflake | US-CA-Menlo Park | $131k-172.2k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/snowflake/152180f5-43c0-40f1-9343-a90395d91460) |
-| Treasury, FX Risk Management | Anthropic | New York City, NY; San Francisco, CA; Seattle, WA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5497077008) |
-| Senior Director, Technical Accounting - Financial Instruments | Anthropic | San Francisco, CA / Seattle, WA / New York City, NY / Washington, DC |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5497793008) |
-| Junior Managers Program - Finance - Mobility | Bosch Group | Farmington Hills, MI, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164665259) |
-| Accountant | gamechanger | GameChanger HQ - New York | $80k-90k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/gamechanger/a26adb34-b799-4314-9260-21e6d016e6e5) |
-| Senior Tax Associate | current-advisors | Remote | $75k-110k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/current-advisors/fc3ccc90-b8a9-4267-8d83-85bea8712492) |
-| Senior Accountant | Accrete | New York, NY |  | 2026-12-01 | [Apply](https://accrete-ai.breezy.hr/p/695b257dad00-senior-accountant) |
-| Audit Senior - Columbus | strategichr | Columbus, Ohio |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/strategichr/jobs/8221631003) |
-| Staff Accountant — Custodial Accounting | pointc | United States - Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/pointc/jobs/5492295008) |
 <!-- JOBS_TABLE_END -->
 
 <details>
