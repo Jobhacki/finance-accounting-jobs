@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>10,796</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>10,780</h3><sub>open finance and accounting jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 00:19 UTC</sub>
+<sub>Snapshot 2026-12-04 04:19 UTC</sub>
 
 </div>
 
@@ -50,11 +50,19 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 
 ## Open jobs
 
-**10,796 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**10,780 open finance and accounting jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 04:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Assistant Controller | Proponent | Brea, CA, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eb462e35-c67b-460b-a2cc-4e1965a28fe4&ccId=19000101_000001&jobId=607008&lang=en_US&source=CC2) |
+| Controller | tessera-labs | San Francisco Office | $219k-287k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/tessera-labs/798a4cda-be17-41d6-8feb-6b6ff1c2d20c) |
+| Head of Strategic Finance | tessera-labs | San Francisco Office | $240k-324k/yr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/tessera-labs/25a5544f-5bf4-49e5-9d43-183b5123d54d) |
+| Tax Desk Specialist | westernalliancebank | Southern California |  | 2026-12-03 | [Apply](https://westernalliancebank.wd5.myworkdayjobs.com/en-US/amh/job/Southern-California/Tax-Desk-Specialist_R14249) |
+| Financial Analyst | SpaceX | San Francisco, CA |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8969242002?gh_jid=8969242002) |
+| Senior Payroll Analyst | mntn | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/mntn/jobs/8444262) |
+| Tax Manager | Lattice | Remote |  | 2026-12-03 | [Apply](https://lattice.com/job?gh_jid=8967392002) |
+| Senior Project Accountant I | true-environmental | United States |  | 2026-12-03 | [Apply](https://jobs.lever.co/true-environmental/efbfa29f-238a-4909-9073-d3336fd51631) |
 | Revenue Accountant | xsolisinc | Remote |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/xsolisinc/jobs/4513494009) |
 | Staff Accountant I | westcoastchildrensclinic | Oakland, CA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/westcoastchildrensclinic/jobs/6280126004) |
 | Finance Manager, GTM | SpaceX | San Francisco, CA |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/spacex/jobs/8966396002?gh_jid=8966396002) |
@@ -128,8 +136,9 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Auditor, Bureau of Audit Services | City of New York | Long Island City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017210856) |
 | Sr. Accounting Associate | City of New York | New York City, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017211526) |
 | Director of Financial Planning & Analysis (FP&A) | Dungarvin | Mendota Heights, MN, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/Dungarvin/744000164919349) |
+| Accounts Payable Specialist | Kee Safety Inc. | Buffalo, NY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704360) |
+| Accounts Receivable and Collections Specialist | Kee Safety Inc. | Buffalo, NY |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704377) |
 | Sr Manager, Product Finance | Egnyte | Mountain View, CA, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/egnyte/job/oMt8AfwH) |
-| Accountant, Senior Associate | Physics Today | College Park, MD, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cde167d2-561e-44db-8dab-df2fc7648b26&ccId=19000101_000001&jobId=620580&lang=en_US&source=CC2) |
 | Financial Analyst I, Emergency Medicine | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=987522&lang=en) |
 | Accountant III, Budget and Resource Office | UT Southwestern Medical Center | Dallas, TX, US |  | 2026-12-02 | [Apply](https://utsw.taleo.net/careersection/2/jobdetail.ftl?job=991718&lang=en) |
 | Financial Analyst I | Commonwealth of Massachusetts | Boston, MA, US |  | 2026-12-02 | [Apply](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260008C5&lang=en) |
@@ -138,13 +147,12 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Manager, Project Accounting | WSP | United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100523) |
 | Financial Analyst | ESPERANZA HEALTH CENTERS | Chicago, IL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4172721) |
 | Finance Specialist | Lincoln Hills Development Corporation | Tell City, IN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706484) |
+| Tax Manager - PCS | bpmcpa | Santa Rosa, CA | $128k-168k/yr | 2026-12-02 | [Apply](https://jobs.lever.co/bpmcpa/1aa5830e-0e2b-4bae-8b2d-e3f51d8db5e8) |
 | Financial Controller | CSL CPAs | Sarasota, FL |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4703526) |
-| Tax Partner / M&A | Aprio | Atlanta, GA |  | 2026-12-02 | [Apply](https://jobs.lever.co/Aprio/fa2cbbf4-44d1-48cc-930d-3c2811ec6328) |
 | Tax Associate | ascendtogether | Cheyenne, WY; Fort Collins, CO; Remote - US |  | 2026-12-02 | [Apply](https://www.ascendtogether.com/partner-firms-jobs/?gh_jid=5285133007) |
 | PMC: Payroll Specialist | pmc | California - Los Angeles Office |  | 2026-12-02 | [Apply](https://www.pmc.com/join-our-team/?gh_jid=4760277005#/jobs/4760277005) |
 | Senior Manager, Accounting | palmettocleantech | 1616 Camden Rd Charlotte, NC 28203 |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/palmettocleantech/jobs/5498268008) |
 | Analyst II, Treasury Operations | Coinbase | Remote - USA |  | 2026-12-02 | [Apply](https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494) |
-| DRG Auditor (REMOTE) | enablecomp | Franklin, TN |  | 2026-12-02 | [Apply](https://jobs.lever.co/enablecomp/2694741f-5eb2-4f77-9a16-b2b99c10c72a) |
 | Finance Operations and Procurement Specialist | bpcs | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/bpcs/jobs/8440028) |
 | Staff Accountant | TwelveStone Health Partners Inc | Murfreesboro, TN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4652604) |
 | Finance - STAT Reporting - Senior Analyst | stage | Des Moines |  | 2026-12-02 | [Apply](https://www.kkr.com/careers/career-opportunities/post?gh_jid=6273398004) |
@@ -190,7 +198,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Billing Representative (Remote) | Munson Healthcare | Remote, Michigan, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017197666) |
 | Warranty Auditor | MSXInternational | Detroit, MI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MSXInternational/3743990017195256) |
 | Warranty Auditor | MSXInternational | Nashville, TN, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/MSXInternational/3743990017195526) |
-| Accounts Receivable Analyst | fuseglobalpartners | Solon, OH |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/fuseglobalpartners/jobs/5498808008) |
 | Tyler Pipe - Accounts Receivable Clerk | McWane | Tyler, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/McWaneInc/3743990017190961) |
 | Senior Director, Financial Planning & Analysis (FP&A) | epicbio | South San Francisco, California, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/epicbio/jobs/6277467004) |
 | Tax Manager | edmentum | United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/edmentum/jobs/6270032004) |
@@ -198,13 +205,6 @@ Accountants, analysts and finance professionals, explore a fresh slice of financ
 | Brokerage Billing Agent | Expeditors | Laredo, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164856228) |
 | Financial Planning Analyst (Hybrid - Jacksonville, FL, USA) | propelus | Hybrid - Jacksonville, FL | $60k-65k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/propelus/5346433c-cc3e-4432-91f5-4d5ceb9b733e) |
 | Specialist Accounts Payable | BoydGaming | Las Vegas, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/BoydGaming/3743990017194826) |
-| Manager, Finance and Administration (Remote) | beam | Flexible within the US |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/beam/jobs/4759991005) |
-| Manager, Accounting | axsometherapeutics | New York, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6275419004) |
-| Controller | Axon | Scottsdale, Arizona, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8215283003) |
-| Tax Manager | avantus | (Hybrid) San Diego, CA, USA |  | 2026-12-02 | [Apply](https://avantus.com/careers?gh_jid=8966154002) |
-| Senior Accountant | delinea | U.S. Remote | $100k-125k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/delinea/e9f328f7-299e-4b09-9c01-138a0bdb2345) |
-| Accounting Manager | clera | Palo Alto | $90k-110k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Clera/b2047730-4d99-4e85-9596-6fe91fc39b4c) |
-| Finance & Strategy Lead | blossom-health | New York City | $120k-180k/yr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/Blossom-Health/22c8b75f-bd85-483e-9bf9-25ed12646746) |
 <!-- JOBS_TABLE_END -->
 
 <details>
